@@ -1,5 +1,0 @@
-User-agent: *
-Disallow: /admin.html
-Allow: /
-
-Sitemap: https://shrikantkudale.is-a.dev/sitemap.xml
