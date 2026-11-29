@@ -1,0 +1,18 @@
+YOUR PHOTO (passport size)
+
+File name : profile.jpg   (all lowercase; .jpeg, .png and .webp also work)
+Ratio     : 7:9 portrait, the same as a 35 mm x 45 mm passport photo
+Size      : 700 x 900 px recommended, 350 x 450 px minimum
+Weight    : under 200 KB
+Framing   : face centred, head and shoulders, plain background
+
+The current profile.jpg is a temporary crop of gallery photo 1. Replace it with yours.
+
+AWS BADGE (optional but recommended)
+
+On Credly, open your badge, download the badge image and save it here as aws-badge.png.
+Without this file the page loads the official badge image from Credly's server.
+
+RESUME
+
+resume.pdf opens from the "Open my resume" button. Replace it to update, keeping the name.
